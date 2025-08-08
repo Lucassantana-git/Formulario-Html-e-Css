@@ -1,0 +1,96 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    color: #404040;
+    /* Flex container */
+    display: flex;
+    /*Altura da tela*/
+    height: 100vh;
+    
+    justify-content: center;
+    align-items: center;
+    background-color: brown;
+    background-image: url(imagem-fundo.png);
+    background-size: cover;
+    background-position: 50%;
+    padding: 20px;
+}
+
+form{
+    /*Flex child do body*/
+    background-color: white;
+    border-radius: 30px;
+    padding: 50px;
+
+    /*flex container*/
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+h1{
+    font-size: 24px;
+}
+
+button{
+    padding: 10px;
+    align-self: center;
+    width: 160px;
+    border-radius: 30px;
+    color: white;
+    background-image: linear-gradient(#256a8a, #3393c1);
+    border: solid 1px #256a8a;
+    border-right-width: 4px;
+    border-bottom-width: 4px;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+input{
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: #f1f1f1;
+}
+
+a{
+    color: #009dff;
+}
+
+.titulo{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.barra-horizontal{
+    background-color: #f87842;
+    height: 5px;
+    width: 210px;
+}
+
+.campo-input{
+    /* flex container */
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.lembrar-me{
+    /* flex container*/
+    display: flex;
+    gap: 5px;
+}
+
+.esqueceu-senha{
+    text-align: center;
+}
+
+
